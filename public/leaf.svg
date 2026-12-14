@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xlink="http://www.w3.org/1999/xlink" xmlns:svgjs="http://svgjs.com/svgjs" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" viewBox="0 0 15.5 24.653051376342773" overflow="visible">
+  <defs id="SvgjsDefs82517">
+    <linearGradient id="SvgjsLinearGradiento9NWjKZUI-" gradientUnits="userSpaceOnUse" x1="10.009876243570103" y1="84.98938604295373" x2="82.03373592431934" y2="12.96552636220446">
+      <stop id="SvgjsStop82520" stop-color="#43da75" offset="0.05"></stop>
+      <stop id="SvgjsStop82521" stop-color="#1a843d" offset="0.95"></stop>
+    </linearGradient>
+  </defs>
+  <g id="SvgjsG82518" transform="scale(0.6939676171883743)" opacity="1">
+    <g id="SvgjsG82522" class="sPAaRDiqZ" transform="translate(-7.940931528836377, -0.7373068306284029) scale(0.37771866323176595)" light-content="false" non-strokable="false" fill="url(#SvgjsLinearGradiento9NWjKZUI-)">
+      <path d="M45.062 80.154S9.322 63.122 25 35.98c0 0 13.902-24.925 25.197-34.028.185 1.529-3.972 12.273 4.141 19.169 3.371 2.865 36.916 29.199-1.858 59.033 0 0-4.721 13.146-5.9 14.831-1.5 2.145-9.143.486-8.429-1.18.505-1.179 8.262-12.95 6.911-13.651z"></path>
+    </g>
+  </g>
+</svg>
